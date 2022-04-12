@@ -10,8 +10,12 @@ Cartella risorse esterne: [link](https://drive.google.com/drive/u/1/folders/10lJ
 1 . **Login**
 E' possibile accedere ed ottenere una sessione inserendo qualsiasi valore nei campi "username" e "password".
 
+2 . **Profilo personale**
+- Elenco Treni creati per ogni utente.
+- Pulsante "aggiungi Treno"
+
 2 . **Inserimento Treno**
-Campi form:
+
 - inserimento sigla Treno;
 
   La composizione di una sigla prevista è:
