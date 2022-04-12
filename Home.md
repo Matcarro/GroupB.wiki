@@ -1,10 +1,18 @@
 ## Funzionalità
-L'applicazione permette all'utente di 
-- accedere tramite Login
-- Inserire una sigla rappresentativa del Treno
-- Inserire il paese associato a quel Treno
-- Visualizzare i dati del treno inserito
-  - Eventuali errori nell'inserimento della sigla vengono corretti
+### Login
+E' possibile accedere ed ottenere una sessione inserendo qualsiasi valore nei campi "username" e "password".
+
+### Inserimento Treno
+E' possibile inserire un treno tramite una sigla.
+La composizione di una sigla prevista è:
++ L : Locomotiva
++ P : Vagone Passeggeri
++ R : Vagone Ristorante
++ C : Vagone Cargo
+
+### Visualizzazione dettagli Treno
+Con l'inserimento di una sigla (corretta) è possibile visualizzare la struttura del treno.
+Viene visualizzata la bandiera del paese inserito (se necessario correggendo l'input dell'utente)
 
 ## Architettura
 + SpringMVC
