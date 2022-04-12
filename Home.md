@@ -20,7 +20,11 @@ Viene visualizzata la bandiera del paese inserito (se necessario correggendo l'i
 
 ## Correzione inserimento Paese
 L'inserimento di un Paese prevede un controllo del testo inserito:
-- Un inserimento corretto visualizza il Paese nella pagina "Visualizzazione dettagli Treno"
-- **se** viene trovata una possibile corrispondenza per una correzione del Paese inserito, questa viene proposta nella pagina "Visualizzazione dettagli Treno"
-  - Proseguire nell'iinserimento del Treno salva la correzione come validata
-- Se non viene trovata alcuna corrispondenza nel Dizionario viene visualizzato un messaggio (alert)
+
+- **CORRETTO**: Un inserimento corretto visualizza il Paese nella pagina "Visualizzazione dettagli Treno"
+
+- **MATCH**: se viene trovata una possibile corrispondenza per una correzione del Paese inserito, questa viene proposta nella pagina "Visualizzazione dettagli Treno"
+  - Viene considerata valida la correzione di una parola con distanza minore(/uguale) di 2;
+  - Proseguire nell'inserimento del Treno salva la correzione come validata
+
+- **MISSING**: Se non viene trovata alcuna corrispondenza nel Dizionario viene visualizzato un messaggio (alert)
