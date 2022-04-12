@@ -1,9 +1,7 @@
-Root link: [live-link](http://localhost:8080/CorsoSpringWeb/)
+- Root link: [live-link](http://localhost:8080/CorsoSpringWeb/)
+- Cartella risorse esterne: [link](https://drive.google.com/drive/u/1/folders/10lJAryI4obJZplE8NrYH3rujGT3Ejd1F)
 
-Cartella risorse esterne: [link](https://drive.google.com/drive/u/1/folders/10lJAryI4obJZplE8NrYH3rujGT3Ejd1F)
-
-
-## Navigazione
+# Navigazione
 
 1 . **Login**
 
@@ -36,6 +34,9 @@ Con l'inserimento di una sigla corretta è possibile visualizzare la struttura d
 Viene visualizzata la bandiera del paese inserito (se necessario correggendo l'input dell'utente)
 
 # Funzionalità
+
+## Creazione nuovo treno
+Ogni utente può creare un nuovo Treno tramite l'inserimento di una sigla e della relativa Nazione.
 
 ## Correzione inserimento Paese
 
