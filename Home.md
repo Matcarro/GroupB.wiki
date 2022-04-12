@@ -5,12 +5,14 @@
 E' possibile accedere ed ottenere una sessione inserendo qualsiasi valore nei campi "username" e "password".
 
 ### Inserimento Treno
-E' possibile inserire un treno tramite una sigla.
+Campi form:
+- inserimento sigla Treno;
 La composizione di una sigla prevista è:
-+ L : Locomotiva
-+ P : Vagone Passeggeri
-+ R : Vagone Ristorante
-+ C : Vagone Cargo
+  + L : Locomotiva
+  + P : Vagone Passeggeri
+  + R : Vagone Ristorante
+  + C : Vagone Cargo
+- inserimento Paese associato al Treno;
 
 ### Visualizzazione dettagli Treno
 Con l'inserimento di una sigla (corretta) è possibile visualizzare la struttura del treno.
