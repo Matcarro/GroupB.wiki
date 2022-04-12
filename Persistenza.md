@@ -1,20 +1,26 @@
 # Modello di Persistenza
-[Modello Persistenza](https://drive.google.com/file/d/1pL0pl3Q6mIV0fsnBg40P-l2qlInCMKOj/view?usp=sharing)
+* [Modello Persistenza](https://drive.google.com/file/d/1pL0pl3Q6mIV0fsnBg40P-l2qlInCMKOj/view?usp=sharing)
+* [File SQL](https://drive.google.com/drive/folders/10lJAryI4obJZplE8NrYH3rujGT3Ejd1F)
 
-# Tabella "Paesi"
+# Tabella "countries"
+Contiene un unico campo:
+* country: **primary key** di tipo varchar
 
-* standard
-* correzione
-* algoritmo
-* data_creazione
+# Tabella "users"
 
-# Tabella "Utenti"
+* username: varchar **primary key**
+* password: varchar (nota: la lunghezza per ora è 10. teoricamente sul db non si salvano le password in chiaro ma per ora è stata fatta una semplificazione)
 
-* id
-* username
-* password
+# Tabella "trains"
 
-# Tabella "Treni"
+* id: campo intero **primary key**
+* owner_username: **foreign key** che punta alla primary key di 'users'
+* build_country: **foreign key** che punta alla primary key di 'countries'; indica la nazione di costruzione
+* sigla: varchar
 
-* sigla
-* 
+# Tabella "searches"
+
+* search: valore della ricerca che corrisponde alla nazione standard, **primary key**
+* standard_country: **foreign key** che punta alla primary di key di 'countries'
+* method: varchar che specifica il metodo utilizzato per la corrispondenza (es: levenshtein, manual, contains)
+* insert_data: tipo date, data dell'inserimento della search
