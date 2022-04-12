@@ -1,4 +1,6 @@
 ## Funzionalità
+[Raccolta risorse aggiuntive](https://drive.google.com/drive/u/1/folders/10lJAryI4obJZplE8NrYH3rujGT3Ejd1F)
+
 ### Login
 E' possibile accedere ed ottenere una sessione inserendo qualsiasi valore nei campi "username" e "password".
 
