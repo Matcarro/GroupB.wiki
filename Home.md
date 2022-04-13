@@ -1,4 +1,4 @@
-- Root link: [live-link](http://localhost:8080/CorsoSpringWeb/)
+- Application root: [live-link](http://localhost:8080/CorsoSpringWeb/)
 - Cartella risorse esterne: [link](https://drive.google.com/drive/u/1/folders/10lJAryI4obJZplE8NrYH3rujGT3Ejd1F)
 
 # Navigazione
