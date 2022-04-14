@@ -24,3 +24,7 @@ Contiene un unico campo:
 * standard_country: **foreign key** che punta alla primary di key di 'countries'
 * method: varchar che specifica il metodo utilizzato per la corrispondenza (es: levenshtein, manual, contains)
 * insert_data: tipo date, data dell'inserimento della search
+
+#DAO
+
+*
