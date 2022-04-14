@@ -1,6 +1,6 @@
 # Modello di Persistenza
 * [Modello Persistenza](https://drive.google.com/file/d/1-oBZGsv-qVZuJNLKeq3lg9ZYjY5R829u/view?usp=sharing)
-* [File SQL](https://drive.google.com/file/d/1rwpZrJ-vaQrBCBKaUc_TzU7VyJAFAiev/view?usp=sharing)
+* [File SQL](https://drive.google.com/file/d/1iIoNGfsaSiBYRvR0tvAX5oZOnYvIB34x/view?usp=sharing)
 
 # Tabella "countries"
 Contiene un unico campo:
