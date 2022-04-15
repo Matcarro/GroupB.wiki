@@ -3,35 +3,45 @@
 
 # Navigazione
 
-1 . **Login**
+1 . **Home**
 
-E' possibile accedere ed ottenere una sessione inserendo qualsiasi valore nei campi "username" e "password".
+La pagina `/home` include un breve tutorial riguardante l'utilizzo dell'applicazione.
 
-2 . **Profilo personale**
+2 . **Login**
 
-- Elenco Treni creati per ogni utente.
-- Pulsante "aggiungi Treno"
+E' possibile accedere inserendo i dati di login tramite la pagina `/login`.
 
-2 . **Inserimento Treno**
+3 . **Profilo personale**
 
-- inserimento sigla Treno;
+Il profilo di ogni utente, alla pagina `/profile`, permette di:
 
-  La composizione di una sigla prevista è:
-  + L : Locomotiva
-  + P : Vagone Passeggeri
-  + R : Vagone Ristorante
-  + C : Vagone Cargo
+- Avviare la procedura di inserimento di un nuovo treno
+- Visualizzare l'elenco dei treni di ogni utente
+
+    3b . **Pannello di controllo**
+
+Il pannello di controllo, alla pagina `/admin`, permette di
+
+- Gestire tutti gli utenti registrati
+- Gestire tutti i treni inseriti
+- Gestire le correzioni di tutte le parole
+
+4 . **Inserimento Treno**
+
+Alla pagina `/insertTrain` è possibile inserire
+- Sigla Treno;
 
 > Sigle malformate generano un errore. Sarà necessario riscrivere correttamente la sigla.
 
-- inserimento Paese associato al Treno;
+- Paese associato al Treno;
 
 > Nome di Nazione non individuato genera un errore.
 
 3 . **Visualizzazione dettagli Treno**
 
-Con l'inserimento di una sigla corretta è possibile visualizzare la struttura del treno.
-Viene visualizzata la bandiera del paese inserito (se necessario correggendo l'input dell'utente)
+Con l'inserimento di una sigla corretta è possibile visualizzare la struttura del treno nella pagina `/viewTrain`.
+
+Viene visualizzata l'eventuale correzione della Nazione inserita con la rispettiva bandiera.
 
 # Funzionalità
 
@@ -39,7 +49,6 @@ Viene visualizzata la bandiera del paese inserito (se necessario correggendo l'i
 Ogni utente può creare un nuovo Treno tramite l'inserimento di una sigla e della relativa Nazione.
 
 ## Correzione inserimento Paese
-
 L'inserimento di un Paese prevede un controllo del testo inserito effettuando un confronto
 
 1. con il nome delle nazioni presenti nel dizionario
