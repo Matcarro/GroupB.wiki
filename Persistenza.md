@@ -5,28 +5,28 @@
 
 
 ## Tabella "countries"
-Contiene un unico campo:
-* **country**: varchar [PK]
+
+* **country**: VARCHAR() [PK]
 
 ## Tabella "users"
 
-* **username**: varchar [PK]
-* password: /t varchar [NN]
+* **username**: VARCHAR() [PK]
+* password: VARCHAR() [NN]
 
 > Nota: la lunghezza per ora è 10. Teoricamente sul db non si salvano le password in chiaro ma per ora è stata fatta una semplificazione
 
 ## Tabella "trains"
 
-* **id**: campo intero [PK]
-* _owner_username_: **foreign key** [FK@'users']
-* _build_country_: **foreign key** [FK@'countries']
-* sigla: varchar
+* **id**: INTEGER [PK]
+* _owner_username_: VARCHAR() [FK@'users']
+* _build_country_: VARCHAR() [FK@'countries']
+* sigla: VARCHAR()
 
 ## Tabella "searches"
 
-* **search**: varchar [PK] (valore della ricerca che corrisponde alla nazione standard)
-* _standard_country_: varchar [FK@'countries'] che punta alla primary di key di 'countries'
-* method: varchar [NN] (specifica il metodo utilizzato per la corrispondenza, es: levenshtein, manual, contains)
-* insert_data: date [NN] (data dell'inserimento della search)
+* **search**: VARCHAR() [PK] (valore della ricerca che corrisponde alla nazione standard)
+* _standard_country_: VARCHAR() [FK@'countries'] che punta alla primary di key di 'countries'
+* method: VARCHAR() [NN] (specifica il metodo utilizzato per la corrispondenza, es: levenshtein, manual, contains)
+* insert_data: DATE [NN] (data dell'inserimento della search)
 
 # DAO
