@@ -17,14 +17,14 @@
 ## Tabella "trains"
 
 * **`id`**: INTEGER [PK]
-* _`owner_username`_ : VARCHAR() [FK@users.username]
-* _`build_country`_  : VARCHAR() [FK@countries.country]
+* _`owner_username`_ : VARCHAR() [FK @ users.username]
+* _`build_country`_  : VARCHAR() [FK @ countries.country]
 * `sigla`              : VARCHAR()
 
 ## Tabella "searches"
 
 * **`search`**          : VARCHAR() [PK] (valore della ricerca che corrisponde alla nazione standard)
-* _`standard_country`_  : VARCHAR() [FK@countries.country] che punta alla primary di key di 'countries'
+* _`standard_country`_  : VARCHAR() [FK @ countries.country] che punta alla primary di key di 'countries'
 * `method`              : VARCHAR() [NN] (specifica il metodo utilizzato per la corrispondenza, es: levenshtein, manual, contains)
 * `insert_data`         : DATE [NN] (data dell'inserimento della search)
 
