@@ -20,11 +20,13 @@ Il profilo di ogni utente, alla pagina `/profile`, permette di:
 
     3b . **Pannello di controllo**
 
-Il pannello di controllo, alla pagina `/admin`, permette di
+    > Accessibile solo ad utenti con permessi di Amminiistratore.
 
-- Gestire tutti gli utenti registrati
-- Gestire tutti i treni inseriti
-- Gestire le correzioni di tutte le parole
+    Il pannello di controllo, alla pagina `/admin`, permette di
+
+    - Gestire tutti gli utenti registrati
+    - Gestire tutti i treni inseriti
+    - Gestire le correzioni di tutte le parole
 
 4 . **Inserimento Treno**
 
