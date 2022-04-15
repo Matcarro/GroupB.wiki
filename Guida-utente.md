@@ -14,13 +14,16 @@ L'inserimento di un Paese prevede un controllo del testo inserito effettuando un
 
 al termine di queste valutazioni i possibili stati sono:
 
- - **EXACT**: Un inserimento corretto visualizza il Paese nella pagina "Visualizzazione dettagli Treno"
+ - **Nazione inserita correttamente** : La Nazione viene mostrata nella pagina di riepilogo
+ - **Trovata correzione per la Nazione inserita** : La correzione viene suggerita nella pagina di riepilogo
+ - **Nessuna corrispondenza trovata per la Nazione inserita** : Viene segnalato un errore nella pagina di riepilogo
 
- - **MATCH**: se viene trovata una possibile corrispondenza per una correzione del Paese inserito, questa viene proposta nella pagina "Visualizzazione dettagli Treno"
-   - Viene considerata valida la correzione di una parola con distanza minore(/uguale) di 2;
-   - Proseguire nell'inserimento del Treno salva la correzione come validata
+Il sistema di correzione testuale per la correzione dei nomi della nazioni implementa:
 
- - **MISSING**: Se non viene trovata alcuna corrispondenza nel Dizionario viene visualizzato un messaggio (alert)
+ + Confronto iniziale con eventuali correzioni già validate
+ + Catena d'esecuzione di algoritmi per il calcolo della distanza
+   + Sistema di votazione per la migliore corrispondenza individuata, permette di salvare le relative statistiche nel DB
+ + Possibilità di validazione manuale nei casi di corrispondenze salvate tramite algoritmo, permette l'aggiunta di correzioni suggerite 
 
 # Navigazione
 
