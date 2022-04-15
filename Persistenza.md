@@ -26,5 +26,3 @@ Contiene un unico campo:
 * insert_data: tipo date, data dell'inserimento della search
 
 #DAO
-
-*
