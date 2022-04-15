@@ -11,7 +11,7 @@ Contiene un unico campo:
 ## Tabella "users"
 
 * **username**: varchar [PK]
-* password: varchar 
+* password: /t varchar [NN]
 
 > Nota: la lunghezza per ora è 10. Teoricamente sul db non si salvano le password in chiaro ma per ora è stata fatta una semplificazione
 
